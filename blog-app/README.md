@@ -17,16 +17,13 @@ BlogSphere is a production-ready full stack blog application with a separate Nex
 
 ## Live Demo
 
-BlogSphere: https://your-vercel-url.vercel.app
+BlogSphere: https://blogsphere-taupe.vercel.app/
 
 ## Demo Account
 
 Email: reviewer@gmail.com
+
 Password: Review123
-
-## Repository
-
-GitHub: https://github.com/yourusername/blogsphere
 
 ## Tech Stack
 
@@ -121,8 +118,6 @@ Create `frontend/.env.local`:
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:5000
 ```
-
-Never commit real secrets or production connection strings.
 
 ## MongoDB Atlas Setup
 
